@@ -1,0 +1,28 @@
+17:22:57 **** Incremental Build of configuration Debug for project ExecutionTime.c ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:5:1: error: unknown type name 'var_type'
+    5 | var_type TestFunction(var_type num);
+      | ^~~~~~~~
+../Core/Src/main.c:5:23: error: unknown type name 'var_type'
+    5 | var_type TestFunction(var_type num);
+      |                       ^~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:9:3: error: unknown type name 'var_type'
+    9 |   var_type main_var;
+      |   ^~~~~~~~
+../Core/Src/main.c:27:14: warning: implicit declaration of function 'TestFunction' [-Wimplicit-function-declaration]
+   27 |   main_var = TestFunction(15);              // test function being timed
+      |              ^~~~~~~~~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:35:1: error: unknown type name 'var_type'
+   35 | var_type TestFunction(var_type num) {
+      | ^~~~~~~~
+../Core/Src/main.c:35:23: error: unknown type name 'var_type'
+   35 | var_type TestFunction(var_type num) {
+      |                       ^~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+17:23:01 Build Failed. 6 errors, 1 warnings. (took 3s.265ms)
+

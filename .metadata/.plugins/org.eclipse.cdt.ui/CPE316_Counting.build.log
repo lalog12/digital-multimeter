@@ -1,0 +1,10 @@
+17:22:53 **** Incremental Build of configuration Debug for project CPE316_Counting ****
+make -j8 all 
+arm-none-eabi-size  CPE316_Counting.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5180	     12	   1572	   6764	   1a6c	CPE316_Counting.elf
+Finished building: default.size.stdout
+ 
+
+17:22:55 Build Finished. 0 errors, 0 warnings. (took 1s.402ms)
+

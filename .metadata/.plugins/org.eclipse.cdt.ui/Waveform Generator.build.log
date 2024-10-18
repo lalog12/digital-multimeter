@@ -1,0 +1,10 @@
+18:27:49 **** Incremental Build of configuration Debug for project Waveform Generator ****
+make -j8 all 
+arm-none-eabi-size  Waveform\ Generator.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5496	     12	   1572	   7080	   1ba8	Waveform Generator.elf
+Finished building: default.size.stdout
+ 
+
+18:27:49 Build Finished. 0 errors, 0 warnings. (took 302ms)
+
